@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Country Search</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🌍 Country Search</h1>
+
+      <!-- section search -->
+      <div class="search-box">
+        <input
+          type="text"
+          placeholder="Search country..."
+          id="inputName"
+          autocomplete="off"
+        />
+        <button id="btnSearch">Search</button>
+      </div>
+
+      <!-- loading -->
+      <div id="loading" class="loading">
+        <div class="loading-text">
+          <span>L</span>
+          <span>o</span>
+          <span>a</span>
+          <span>d</span>
+          <span>i</span>
+          <span>n</span>
+          <span>g</span>
+          <span>.</span>
+          <span>.</span>
+          <span>.</span>
+        </div>
+      </div>
+
+      <!-- ERROR -->
+      <div id="error" class="error">
+        <div class="error-icon">⚠️</div>
+        <p id="errorText"></p>
+      </div>
+
+      <!-- Content -->
+      <div id="result" class="results">
+        <div class="country-card">
+          <div class="country-flagName">
+            <div class="flag-name">
+              <img alt="flag" id="flag" />
+              <div class="tab-name">
+                <h2 class="country-name" id="nameCountry">-</h2>
+                <p class="country-currency">
+                  <span class="label-currency">currency: </span>
+                  <span class="value-currency" id="currency">-</span>
+                </p>
+              </div>
+            </div>
+            <div class="current-name">
+              <p class="value-current" id="currentName">-</p>
+            </div>
+          </div>
+          <div class="country-content">
+            <p class="country-detail">
+              <span class="label">Capital</span>
+              <span class="value" id="capital">-</span>
+            </p>
+            <p class="country-detail">
+              <span class="label">Population</span>
+              <span class="value" id="population">0</span>
+            </p>
+            <p class="country-detail">
+              <span class="label">Region</span>
+              <span class="value" id="region">-</span>
+            </p>
+            <p class="country-detail">
+              <span class="label">Luas Wilayah</span>
+              <span class="value" id="anArea">0</span>
+            </p>
+            <p class="country-detail">
+              <span class="label">Bahasa</span>
+              <span class="value" id="language">-</span>
+            </p>
+            <p class="country-detail">
+              <span class="label">Zona Waktu</span>
+              <span class="value" id="timeZone">-</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
